@@ -2,4 +2,94 @@ img{
 max-width: 100%;
 width: 300px;
 height: 200px;
+border-radius: 60%;
+opacity: 100%;
 }
+#Bulgaria{
+background-color: aqua;
+text-align: center;
+opacity: 0.75;
+border: 3px solid white;
+margin: 5px;
+}
+#Gorog{
+background-color: antiquewhite;
+text-align: center;
+opacity: 0.75;
+border: 3px solid white;
+margin: 5px;
+}
+#long{
+background-color: darkblue;
+color: white;
+text-align: center;
+opacity: 0.75;
+border: 3px solid white;
+margin: 5px;
+}
+#festes{
+background-color: dimgray;
+text-align: center;
+opacity: 0.75;
+border: 3px solid white;
+margin: 5px;
+}
+#tarolo{
+display: grid;
+grid-template-columns: 1fr 1fr;
+background-color: cadetblue;
+}
+body{
+    background-image: url(https://images.pexels.com/photos/262325/pexels-photo-262325.jpeg?cs=srgb&dl=pexels-pixabay-262325.jpg&fm=jpg);
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size: cover;
+}
+h1{
+text-align: center;
+color: white;
+font-weight: bold;
+
+}
+
+#festes:hover{
+background-color: dimgray;
+text-align: center;
+opacity: 1;
+}
+#long:hover{
+background-color: darkblue;
+color: white;
+text-align: center;
+opacity: 1;
+}
+#Bulgaria:hover{
+background-color: aqua;
+text-align: center;
+opacity: 1;
+}
+#Gorog:hover{
+background-color: antiquewhite;
+text-align: center;
+opacity: 1;
+}
+nav{
+text-align: center;
+background-color: cadetblue;
+padding-top: 10px;
+margin-bottom: 5px;
+display: grid;
+grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+a{
+margin: 6px;
+background-color: darkblue;
+text-decoration: none;
+color: white;
+border: 5px solid white;
+}
+a:hover{
+font-size: larger;
+color: cyan;
+}
+
